@@ -1,43 +1,30 @@
-<h2 class="mb-3">Liste des événements</h2>
+<!-- {{ eventList }} -->
+<div class="container py-4">
+  <h2 class="mb-3">Liste des événements</h2>
 
-<input type="text" class="form-control mb-4"
-       placeholder="Rechercher un événement"
-       [(ngModel)]="searchText">
+  <!-- Recherche -->
+  <input
+    type="text"
+    class="form-control mb-4"
+    placeholder="Rechercher un événement"
+    [(ngModel)]="searchItem"
+  />
 
-<div class="row g-3">
-  <div class="col-md-4" *ngFor="let event of filteredEvents">
-    <div class="card h-100 shadow-sm">
+  <button type="button" class="btn btn-primary" routerLink="./add">
+    Add new event
+  </button>
 
-      <img [src]="event.imageUrl" 
-           class="card-img-top img-fluid"
-           style="height: 200px; object-fit: cover;" 
-           [alt]="event.titre">
-
-      <div class="card-body">
-      
-        <h5 class="card-title">{{ event.titre | uppercase }}</h5>
-
-        <p class="text-muted">{{ event.description }}</p>
-        <p>Date: {{ event.date | date:'mediumDate' }}</p>
-        <p class="fw-bold">Lieu: {{ event.lieu }}</p>
-        <p>Prix (décimal) : {{ event.prix | number:'1.2-2' }} €</p>
-        <p>Prix (devise) : {{ event.prix | currency:'EUR':'symbol' }} €</p>
-
-        <p>Places disponibles: {{ event.nbplaces }}</p>
-
-        
-        <button class="btn btn-sm btn-primary"
-                (click)="incrementLike(event)"
-                >
-          👍 Like
-        </button>
-        <button class="btn btn-sm btn-primary"
-        (click)="bytecket(event)"
-        [disabled]="isExpired(event)">
-         by tecket
+  <div class="row g-3">
+    <div class="col-md-4" *ngFor="let event of filteredList">
+      <app-card
+        [event]="event"
+        (notifLike)="buy(event)"
+        (notifLike)="incLikes(event)"
+      ></app-card>
+    
+      <button class="btn btn-info mt-2" (click)="participate(event.id, event.prix)">
+        Participer
       </button>
-        <span class="ms-2">{{ event.nbrLike }}</span>
-      </div>
     </div>
-  </div>
+    
 </div>

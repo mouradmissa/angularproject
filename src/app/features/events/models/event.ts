@@ -9,5 +9,7 @@ export interface Event {
     imageUrl: string;
     nbplaces: number;
     nbrLike: number;
+    domaines?: string[];
+
   }
-  
+ 

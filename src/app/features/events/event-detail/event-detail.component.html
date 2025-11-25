@@ -1,0 +1,11 @@
+<div *ngIf="event" class="container mt-4">
+    <h2>{{ event.titre }}</h2>
+    <img [src]="event.imageUrl" class="img-fluid mb-3" alt="{{ event.titre }}">
+    <p><strong>Description :</strong> {{ event.description }}</p>
+    <p><strong>Date :</strong> {{ event.date | date:'mediumDate' }}</p>
+    <p><strong>Lieu :</strong> {{ event.lieu }}</p>
+    <p><strong>Prix :</strong> {{ event.prix | currency:'EUR' }}</p>
+    <p><strong>Places disponibles :</strong> {{ event.nbplaces }}</p>
+  
+    <button class="btn btn-secondary mt-3" routerLink="/events">⬅ Retour à la liste</button>
+  </div>

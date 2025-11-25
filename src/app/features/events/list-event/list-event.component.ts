@@ -1,60 +1,46 @@
 import { Component } from '@angular/core';
 import { Event } from '../models/event';
+import { DataService } from '../../../shared/services/data.service';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-list-event',
   templateUrl: './list-event.component.html',
-  styleUrls: ['./list-event.component.css']
+  styleUrl: './list-event.component.css',
 })
 export class ListEventComponent {
+  searchItem: string = '';
+  eventList: Event[] = [];
+  filteredList: Event[] = [];
 
-  searchText: string = '';
+  // ✅ un seul constructeur
+  constructor(
+    private data: DataService,
+    private router: Router
+  ) {}
 
-  events: Event[] = [
-    {
-      id: 1,
-      titre: 'Concert de Jazz',
-      description: 'Un super concert de jazz à Paris.',
-      date: new Date('2025-12-01'),
-      lieu: 'Paris',
-      prix: 50,
-      organisateurId: 1,
-      imageUrl: 'images/banner.png',
-      nbplaces: 100,
-      nbrLike: 0
-    },
-    {
-      id: 2,
-      titre: 'Exposition d’art',
-      description: 'Découvrez les œuvres modernes.',
-      date: new Date('2025-12-20'),
-      lieu: 'Lyon',
-      prix: 20,
-      organisateurId: 2,
-      imageUrl: 'images/banner.png',
+  participate(eventId: number, price: number) {
+    this.router.navigate([`/events/participate/${eventId}/${price}`]);
+  }
 
-      nbplaces: 50,
-      nbrLike: 0
-    }
-   
-  ];
+  ngOnInit() {
+    this.eventList = this.data.getEventList();
+    this.filteredList = this.eventList;
+  }
 
- 
-  incrementLike(event: Event) {
+  incLikes(event: Event) {
     event.nbrLike++;
   }
-  bytecket(event: Event) {
-    event.nbrLike--;
+
+  buy(event: Event) {
+    event.nbplaces--;
   }
 
-  isExpired(event: Event): boolean {
+  dateExpire(event: Event) {
     return new Date(event.date) < new Date();
   }
-  get filteredEvents(): Event[] {
-    if (!this.searchText) return this.events;
-    return this.events.filter(event =>
-      (event.titre.toLowerCase().includes(this.searchText.toLowerCase())||event.lieu.toLowerCase().includes(this.searchText.toLowerCase()))
-    );
-  }
 
+  filter() {
+    return this.filteredList;
+  }
 }

@@ -1,20 +1,30 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms'; // <-- pour ngModel
-import { RouterModule } from '@angular/router'; // <-- utile pour les routes internes
+import { RouterModule } from '@angular/router';
 
 import { EventsRoutingModule } from './events-routing.module';
 import { EventsComponent } from './events.component';
-import { ListEventComponent } from './list-event/list-event.component'; // <-- ajoute ton composant ici
+import { ListEventComponent } from './list-event/list-event.component';
+import { EventDetailComponent } from './event-detail/event-detail.component';
+import { CardComponent } from './card/card.component';
+import { AddEventComponent } from './add-event/add-event.component';
+
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { ParticipationFormComponent } from './participation-form/participation-form.component';
 
 @NgModule({
   declarations: [
     EventsComponent,
-    ListEventComponent
+    ListEventComponent,
+    EventDetailComponent,
+    CardComponent,
+    AddEventComponent,
+    ParticipationFormComponent
   ],
   imports: [
-    CommonModule,      // <-- contient les pipes natifs comme uppercase, date, etc.
-    FormsModule,       // <-- permet [(ngModel)]
+    CommonModule,
+    FormsModule,
+    ReactiveFormsModule,
     RouterModule,
     EventsRoutingModule
   ]
