@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+<<<<<<< HEAD
 import { CardComponent } from '../../layout/card/card.component';
 import { DataService } from '../../shared/services/data.service';
 import { Event } from '../../models/event';
@@ -29,4 +30,14 @@ export class HomeComponent {
   handleBuy(event: Event) {
     event.nbPlaces--;
   }
+=======
+
+@Component({
+  selector: 'app-home',
+  templateUrl: './home.component.html',
+  styleUrl: './home.component.css'
+})
+export class HomeComponent {
+
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
 }

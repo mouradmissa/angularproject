@@ -13,13 +13,28 @@
   <button type="button" class="btn btn-primary" routerLink="./add">
     Add new event
   </button>
+<<<<<<< HEAD
   <div class="row g-3">
     <div class="col-md-4" *ngFor="let event of filter()">
+=======
+
+  <div class="row g-3">
+    <div class="col-md-4" *ngFor="let event of filteredList">
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
       <app-card
         [event]="event"
         (notifLike)="buy(event)"
         (notifLike)="incLikes(event)"
       ></app-card>
+<<<<<<< HEAD
     </div>
   </div>
+=======
+    
+      <button class="btn btn-info mt-2" (click)="participate(event.id, event.prix)">
+        Participer
+      </button>
+    </div>
+    
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
 </div>

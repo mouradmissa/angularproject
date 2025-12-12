@@ -1,6 +1,7 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { HomeComponent } from './layout/home/home.component';
+<<<<<<< HEAD
 import { NotfoundComponent } from './notfound/notfound.component';
 
 const routes: Routes = [
@@ -18,10 +19,33 @@ const routes: Routes = [
       import('./features/tickets/tickets.module').then((m) => m.TicketsModule),
   },
   { path: '**', component: NotfoundComponent },
+=======
+import { NotFoundComponent } from './layout/not-found/not-found.component';
+
+const routes: Routes = [
+  
+  { path: '', component: HomeComponent },
+  { path: 'home', redirectTo: '', pathMatch: 'full' },
+  
+  
+  {
+    path: 'events',
+    loadChildren: () =>
+      import('./features/events/events.module').then(m => m.EventsModule)
+  },  
+  { path: 'ticket', loadChildren: () => import('./features/ticket/ticket.module').then(m => m.TicketModule) }, 
+  { path: '**', component: NotFoundComponent },
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
 ];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
+<<<<<<< HEAD
   exports: [RouterModule],
 })
 export class AppRoutingModule {}
+=======
+  exports: [RouterModule]
+})
+export class AppRoutingModule { }
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e

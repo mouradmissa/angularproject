@@ -3,7 +3,11 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
+<<<<<<< HEAD
     "WorkshopTwin": {
+=======
+    "eventhub": {
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -23,7 +27,11 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
+<<<<<<< HEAD
             "outputPath": "dist/workshop-twin",
+=======
+            "outputPath": "dist/eventhub",
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -37,8 +45,13 @@
               }
             ],
             "styles": [
+<<<<<<< HEAD
               "src/styles.css",
               "node_modules/bootstrap/dist/css/bootstrap.css"
+=======
+
+              "src/styles.css"
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
             ],
             "scripts": []
           },
@@ -70,10 +83,17 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
+<<<<<<< HEAD
               "buildTarget": "WorkshopTwin:build:production"
             },
             "development": {
               "buildTarget": "WorkshopTwin:build:development"
+=======
+              "buildTarget": "eventhub:build:production"
+            },
+            "development": {
+              "buildTarget": "eventhub:build:development"
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
             }
           },
           "defaultConfiguration": "development"
@@ -96,6 +116,10 @@
               }
             ],
             "styles": [
+<<<<<<< HEAD
+=======
+
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
               "src/styles.css"
             ],
             "scripts": []
@@ -105,6 +129,10 @@
     }
   },
   "cli": {
+<<<<<<< HEAD
     "analytics": "743c1b1f-d420-4e68-b557-134a18c39666"
+=======
+    "analytics": "e09e33e0-87a6-4361-bb00-958cc4157e95"
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
   }
 }

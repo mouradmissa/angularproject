@@ -1,12 +1,18 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+<<<<<<< HEAD
 import { EventsComponent } from './events.component';
 import { ListEventComponent } from './list-event/list-event.component';
 import { EventDetailsComponent } from './event-details/event-details.component';
+=======
+import { ListEventComponent } from './list-event/list-event.component';
+import { EventDetailComponent } from './event-detail/event-detail.component';
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
 import { AddEventComponent } from './add-event/add-event.component';
 import { ParticipationFormComponent } from './participation-form/participation-form.component';
 
 const routes: Routes = [
+<<<<<<< HEAD
   {
     path: '',
     component: EventsComponent,
@@ -28,3 +34,17 @@ const routes: Routes = [
   exports: [RouterModule],
 })
 export class EventsRoutingModule {}
+=======
+  { path: 'add', component: AddEventComponent },
+  { path: 'participate/:id/:price', component: ParticipationFormComponent },
+  { path: ':id', component: EventDetailComponent },
+  { path: '', component: ListEventComponent } 
+];
+
+
+@NgModule({
+  imports: [RouterModule.forChild(routes)],
+  exports: [RouterModule]
+})
+export class EventsRoutingModule { }
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
