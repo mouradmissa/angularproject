@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
 <h3>participation-form !</h3>
 
 <form #form="ngForm">
@@ -31,3 +35,63 @@
   <label for="">total : {{totalPrice}}</label>
   <button [disabled]="form.invalid">save</button>
 </form>
+<<<<<<< HEAD
+=======
+=======
+<div class="container mt-4">
+
+    <h3>Participation à l'évènement {{ eventId }}</h3>
+  
+    <form #f="ngForm" (ngSubmit)="submit(f)">
+  
+      <!-- Email -->
+      <label>Email :</label>
+      <input type="email"
+             class="form-control"
+             name="email"
+             ngModel
+             required
+             email
+             #email="ngModel">
+  
+      <div class="text-danger" *ngIf="email.touched && email.invalid">
+        <span *ngIf="email.errors?.['required']">Email obligatoire.</span>
+        <span *ngIf="email.errors?.['email']">Format email invalide.</span>
+      </div>
+  
+  
+      <!-- Nombre de places -->
+      <label class="mt-3">Nombre de places :</label>
+      <input type="number"
+             class="form-control"
+             name="nbPlaces"
+             ngModel
+             required
+             min="1"
+             #nbPlaces="ngModel"
+             (blur)="onPlacesChange(nbPlaces.value)">
+  
+      <div class="text-danger" *ngIf="nbPlaces.touched && nbPlaces.invalid">
+        <span *ngIf="nbPlaces.errors?.['required']">Champ obligatoire.</span>
+        <span *ngIf="nbPlaces.errors?.['min']">Doit être supérieur à 0.</span>
+      </div>
+  
+  
+      <div *ngIf="totalPrice !== null" class="alert alert-info mt-3">
+        Prix total : <strong>{{ totalPrice }} €</strong>
+      </div>
+  
+  
+      <!-- Bouton Soumettre -->
+      <button class="btn btn-success mt-3"
+              type="submit"
+              [disabled]="f.invalid">
+        Soumettre
+      </button>
+  
+    </form>
+  
+  </div>
+  
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5

@@ -1,4 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
 input.ng-touched,
 textarea.ng-touched {
   border: 2px solid blue;
@@ -19,3 +23,9 @@ textarea.ng-invalid.ng-touched {
   border: 2px solid red;
   background-color: #f8d7da;
 }
+<<<<<<< HEAD
+=======
+=======
+@import "bootstrap/dist/css/bootstrap.min.css";
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5

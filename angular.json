@@ -3,7 +3,15 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
+<<<<<<< HEAD
     "WorkshopTwin": {
+=======
+<<<<<<< HEAD
+    "WorkshopTwin": {
+=======
+    "eventhub": {
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -23,7 +31,15 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
+<<<<<<< HEAD
             "outputPath": "dist/workshop-twin",
+=======
+<<<<<<< HEAD
+            "outputPath": "dist/workshop-twin",
+=======
+            "outputPath": "dist/eventhub",
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -37,8 +53,18 @@
               }
             ],
             "styles": [
+<<<<<<< HEAD
               "src/styles.css",
               "node_modules/bootstrap/dist/css/bootstrap.css"
+=======
+<<<<<<< HEAD
+              "src/styles.css",
+              "node_modules/bootstrap/dist/css/bootstrap.css"
+=======
+
+              "src/styles.css"
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
             ],
             "scripts": []
           },
@@ -70,10 +96,23 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
               "buildTarget": "WorkshopTwin:build:production"
             },
             "development": {
               "buildTarget": "WorkshopTwin:build:development"
+<<<<<<< HEAD
+=======
+=======
+              "buildTarget": "eventhub:build:production"
+            },
+            "development": {
+              "buildTarget": "eventhub:build:development"
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
             }
           },
           "defaultConfiguration": "development"
@@ -96,6 +135,13 @@
               }
             ],
             "styles": [
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
               "src/styles.css"
             ],
             "scripts": []
@@ -103,5 +149,15 @@
         }
       }
     }
+<<<<<<< HEAD
+=======
+  },
+  "cli": {
+<<<<<<< HEAD
+    "analytics": "743c1b1f-d420-4e68-b557-134a18c39666"
+=======
+    "analytics": "e09e33e0-87a6-4361-bb00-958cc4157e95"
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
   }
 }

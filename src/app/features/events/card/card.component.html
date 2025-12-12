@@ -1,4 +1,8 @@
 <div class="card h-100 shadow-sm">
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
   <img
     src="{{ event.imageUrl }}"
     class="card-img-top img-fluid"
@@ -45,3 +49,39 @@
     <span class="ms-2">put your data</span>
   </div>
 </div>
+<<<<<<< HEAD
+=======
+=======
+    <img [src]="event.imageUrl" 
+         class="card-img-top img-fluid"
+         style="height: 200px; object-fit: cover;" 
+         [alt]="event.titre">
+  
+    <div class="card-body">
+      <h5 class="card-title">{{ event.titre | uppercase }}</h5>
+      <p class="text-muted">{{ event.description }}</p>
+      <p>Date: {{ event.date | date:'mediumDate' }}</p>
+      <p class="fw-bold">Lieu: {{ event.lieu }}</p>
+      <p>Prix (décimal) : {{ event.prix | number:'1.2-2' }} €</p>
+      <p>Prix (devise) : {{ event.prix | currency:'EUR':'symbol' }} €</p>
+      <p>Places disponibles: {{ event.nbplaces }}</p>
+  
+      <button class="btn btn-sm btn-primary"
+              (click)="incrementLikecard()">
+        👍 Like
+      </button>
+  
+      <button class="btn btn-sm btn-success"
+              (click)="bytecketcard()"
+              
+
+              >
+        🎟️ Buy Ticket
+      </button>
+  
+      <span class="ms-2">{{ event.nbrLike }}</span>
+    </div>
+  </div>
+  
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5

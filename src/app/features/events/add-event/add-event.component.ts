@@ -3,7 +3,15 @@ import { FormArray, FormControl, FormGroup, Validators } from '@angular/forms';
 import { futurDateValidator } from '../../../shared/validators/futur-date.validator';
 import { DataService } from '../../../shared/services/data.service';
 import { Router } from '@angular/router';
+<<<<<<< HEAD
 import type { Event } from '../../../models/event';
+=======
+<<<<<<< HEAD
+import type { Event } from '../../../models/event';
+=======
+import type { Event } from '../models/event';
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
 
 @Component({
   selector: 'app-add-event',
@@ -80,6 +88,10 @@ export class AddEventComponent {
     const formValue = this.eventForm.value;
     const newEvent: Event = {
       id: 5,
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
       title: formValue.titre,
       description: formValue.description,
       date: new Date(formValue.date),
@@ -93,6 +105,24 @@ export class AddEventComponent {
     };
 
     // this.eventService.addEvent(newEvent);
+<<<<<<< HEAD
+=======
+=======
+      titre: formValue.titre,
+      description: formValue.description,
+      date: new Date(formValue.date),
+      prix: Number(formValue.prix),
+      nbplaces: Number(formValue.nbPlaces),
+      lieu: formValue.lieu,
+      imageUrl: formValue.imageUrl || '',
+      domaines: formValue.domaines,
+      organisateurId: 1,
+      nbrLike: 0,
+    };
+
+    this.eventService.addEvent(newEvent);
+>>>>>>> 6630fcb221bcb674754fd7707c248d026a228a1e
+>>>>>>> f5df84cc9a07acfb410a0432e4698b6b37b554d5
     this.router.navigate(['/events']);
   }
 }
